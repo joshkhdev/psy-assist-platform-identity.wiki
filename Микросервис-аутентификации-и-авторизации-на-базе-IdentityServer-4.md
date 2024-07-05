@@ -60,7 +60,7 @@ graph LR
         Login --> SignInManager["SignInManager"]
         Login --> HttpClient["HttpClient"]
         HttpClient --> IdentityServer["Identity Server 4"]
-        IdentityServer --> |Midddleware:\nВыдача токена| WebApp
+        IdentityServer --> |Выдача токена| WebApp
         AnyController --> SecureResource["Secure Resource"]
         SecureResource --> |Midddleware:\nПроверка токена| WebApp
     end
